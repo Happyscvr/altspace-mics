@@ -4,7 +4,7 @@ Two microphones on stands for your Altspace world, made by Happyshortcircuit: on
 
 ## What they do
 
-- Pick one up and talk, and you'll be heard across the room
+- Pick one up and talk (megaphone enabled)
 - Let go close to the stand to put it back
 - Or do a mic drop! It goes back to its stand by itself after 5 seconds
 - Everyone in the world sees it move
